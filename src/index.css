@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+@import "tailwindcss";
+/* 1. Imports FIRST */
+
+/* 2. Tailwind Directives NEXT (if you are using them) */
+
+/* 3. Your Custom Styles LAST */
+:root {
+  font-family: 'Inter', sans-serif;
+  background-color: #E5E5E5;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+/* Optimization for GSAP animations */
+canvas, img, svg, div {
+  outline: none;
+}
+
+/* Custom Scrollbar to match the minimal aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E5E5E5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000;
+  border-radius: 10px;
+}
+
+/* Ensure sections have no conflicting backgrounds */
+section {
+  background-color: transparent !important;
+}

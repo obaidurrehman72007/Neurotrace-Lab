@@ -1,16 +1,40 @@
-# React + Vite
+# 🧠 Neurotrace.Lab | Next-Gen Neural Interface
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/react-%23202322.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/)
+[![GSAP](https://img.shields.io/badge/gsap-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=white)](https://greensock.com/)
+[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Framer](https://img.shields.io/badge/framer-%230055FF.svg?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
-Currently, two official plugins are available:
+**Neurotrace.Lab** is a cinematic, high-performance web experience at the intersection of neuroscience and digital interaction. Built with a "diagnostic-first" aesthetic, this portal demonstrates advanced front-end engineering, utilizing real-time behavioral mapping visualizations and a pressurized "Neural Core" UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Cinematic Motion:** Smooth momentum scrolling powered by **Lenis** and synchronized with **GSAP ScrollTrigger**.
+* **Neural Core Hub:** A dynamic, sonar-pulse central visualization built with **Framer Motion** and specialized SVG filters.
+* **Micro-Behavioral Design:** Industrial typography, glassmorphism, and a global 80px technical grid system.
+* **Architect Terminal:** A developer-centric footer featuring live system console logs and geographical tracking.
+* **Ultra-Responsive:** Adaptive scaling from 4K displays down to mobile devices without loss of animation fidelity.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+| :--- | :--- |
+| **React (Vite)** | Core Framework & Bundling |
+| **GSAP** | Macro Scroll Animations & Parallax |
+| **Framer Motion** | Micro-interactions & Physics-based pulses |
+| **Lenis** | Cinematic Momentum Scrolling |
+| **Tailwind CSS** | Utility-first Styling & PostCSS Processing |
+| **React Icons** | Industrial & Social Iconography |
+
+---
+
+## 🚀 Installation & Deployment
+
+### 1. Clone the environment
+```bash
+git clone [https://github.com/obaidurrehman72007/Neurotrace-Lab.git](https://github.com/obaidurrehman72007/Neurotrace-Lab.git)
+cd neurotrace-lab
